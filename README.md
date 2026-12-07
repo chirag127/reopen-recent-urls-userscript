@@ -27,6 +27,31 @@ Auto-updates on every push via the `@updateURL` metadata.
 | `Show recent URLs` | Opens the overlay |
 | `Clear recent URLs` | Wipes the buffer |
 
+## Run and test
+
+There is no build step and no test suite. The repository holds one file: `reopen-recent-urls.user.js`.
+
+Syntax check (offline):
+
+```sh
+node --check reopen-recent-urls.user.js
+```
+
+No output and exit code 0 means the file parses.
+
+## Configuration
+
+Constants at the top of the script:
+
+- `KEY = 'recent-urls'`: the `GM_setValue` storage key.
+- `MAX = 30`: buffer size.
+
+## Project layout
+
+- `reopen-recent-urls.user.js`: the userscript (metadata block plus code).
+- `okf/`: knowledge bundle. Start at `okf/index.md`.
+- `LICENSE`: MIT.
+
 ## Known limitations
 
 - Storage is per-userscript-manager, not synced across devices
