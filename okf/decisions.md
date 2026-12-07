@@ -2,6 +2,7 @@
 type: Reference
 description: Design decisions evident in the reopen-recent-urls code.
 tags: [userscript, decisions]
+sources: [reopen-recent-urls.user.js]
 generated: { by: claude-code, at: 2026-12-07 }
 ---
 

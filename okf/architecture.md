@@ -2,6 +2,7 @@
 type: Architecture
 description: Structure and data flow of the reopen-recent-urls userscript.
 tags: [userscript, architecture]
+sources: [reopen-recent-urls.user.js]
 generated: { by: claude-code, at: 2026-12-07 }
 ---
 

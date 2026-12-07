@@ -2,15 +2,15 @@
 
 # reopen-recent-urls
 
-[⭐ Star this Repo ⭐](https://github.com/chirag127/userscripts)
+[⭐ Star this Repo ⭐](https://github.com/chirag127/reopen-recent-urls-userscript)
 
-Keeps a rolling ring-buffer of the last 30 URLs you closed across all tabs. Open the menu to see the list; click any entry to reopen it in a new tab. Survives browser restart via `GM_setValue`.
+Keeps a rolling ring-buffer of the last 30 URLs you left (tab close, navigation or refresh) across all tabs. Open the menu to see the list; click any entry to reopen it in a new tab. Survives browser restart via `GM_setValue`.
 
 ## Install
 
 [Click here to install in Tampermonkey / Violentmonkey / ScriptCat](https://raw.githubusercontent.com/chirag127/reopen-recent-urls-userscript/main/reopen-recent-urls.user.js)
 
-Auto-updates on every push via the `@updateURL` metadata.
+Your userscript manager checks `@updateURL` and installs an update only when `@version` goes up (currently `0.1.0`). Pushes that do not bump `@version` are not delivered.
 
 ## Behavior
 
@@ -29,7 +29,7 @@ Auto-updates on every push via the `@updateURL` metadata.
 
 ## Run and test
 
-There is no build step and no test suite. The repository holds one file: `reopen-recent-urls.user.js`.
+There is no build step and no test suite. The repository has one script file: `reopen-recent-urls.user.js`.
 
 Syntax check (offline):
 
@@ -61,4 +61,4 @@ Constants at the top of the script:
 
 ## License
 
-MIT. See [LICENSE](../../LICENSE).
+MIT. See [LICENSE](LICENSE).
